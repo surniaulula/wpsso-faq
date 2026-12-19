@@ -12,7 +12,7 @@ Requires Plugins: wpsso
 Requires PHP: 7.4.33
 Requires At Least: 6.0
 Tested Up To: 7.2
-Stable Tag: 7.1.0
+Stable Tag: 7.2.0
 
 Create FAQ and Question / Answer Pages with optional shortcodes to include FAQs and Questions / Answers in your content.
 
@@ -79,12 +79,12 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
-**Version 7.2.0-rc.1 (2026/12/19)**
+**Version 7.2.0 (2026/12/20)**
 
 * **New Features**
 	* None.
 * **Improvements**
-	* Updated the minimum required version for WPSSO Core v22.9.0-rc.1.
+	* Updated the minimum required version for WPSSO Core v22.9.0.
 * **Bugfixes**
 	* None.
 * **Developer Notes**
@@ -92,7 +92,7 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 * **Requires At Least**
 	* PHP v7.4.33.
 	* WordPress v6.0.
-	* WPSSO Core v22.9.0-rc.1.
+	* WPSSO Core v22.9.0.
 
 **Version 7.1.0 (2025/07/02)**
 
@@ -111,9 +111,9 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 == Upgrade Notice ==
 
-= 7.2.0-rc.1 =
+= 7.2.0 =
 
-(2026/12/19) Updated the minimum required version for WPSSO Core v22.9.0-rc.1.
+(2026/12/20) Updated the minimum required version for WPSSO Core v22.9.0.
 
 = 7.1.0 =
 
