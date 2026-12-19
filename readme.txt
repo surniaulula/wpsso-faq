@@ -79,6 +79,21 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
+**Version 7.2.0-dev.1 (TBD)**
+
+* **New Features**
+	* None.
+* **Improvements**
+	* None.
+* **Bugfixes**
+	* None.
+* **Developer Notes**
+	* None.
+* **Requires At Least**
+	* PHP v7.4.33.
+	* WordPress v6.0.
+	* WPSSO Core v22.9.0-dev.1.
+
 **Version 7.1.0 (2025/07/02)**
 
 * **New Features**
@@ -94,107 +109,13 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 	* WordPress v6.0.
 	* WPSSO Core v21.4.1.
 
-**Version 7.0.0 (2025/06/14)**
-
-* **New Features**
-	* Renamed the add-on to "WPSSO Schema PAQ Page Manager".
-* **Improvements**
-	* None.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* None.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v20.0.0.
-
-**Version 6.0.0 (2025/05/28)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* Renamed "FAQ Groups" to "FAQ Categories".
-	* Added new options under the SSO &gt; FAQ Settings &gt; Add-on Settings tab:
-		* Disable FAQ Categories
-		* Disable FAQ Tags
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* None.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v18.21.0.
-
-**Version 5.4.1 (2025/03/08)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* Updated admin menu priority.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* None.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v18.20.0.
-
-**Version 5.4.0 (2024/09/07)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* None.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* Renamed and moved the `WpssoFaqPost` class to `WpssoFaqIntegAdminPost`.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v18.10.0.
-
-**Version 5.3.0 (2024/08/25)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* None.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* Changed the main instantiation action hook from 'init_objects' to 'init_objects_preloader'.
-* **Requires At Least**
-	* PHP v7.2.34.
-	* WordPress v5.8.
-	* WPSSO Core v18.5.0.
-
 == Upgrade Notice ==
+
+= 7.2.0-dev.1 =
+
+(TBD) None.
 
 = 7.1.0 =
 
 (2025/07/02) Renamed "FAQ Categories" to "FAQ Pages".
-
-= 7.0.0 =
-
-(2025/06/14) Renamed the add-on to "WPSSO Schema PAQ Page Manager".
-
-= 6.0.0 =
-
-(2025/05/28) Renamed "FAQ Groups" to "FAQ Categories". Added new "Disable FAQ Categories" and "Disable FAQ Tags" options.
-
-= 5.4.1 =
-
-(2025/03/08) Updated admin menu priority.
-
-= 5.4.0 =
-
-(2024/09/07) Renamed and moved the `WpssoFaqPost` class to `WpssoFaqIntegAdminPost`.
-
-= 5.3.0 =
-
-(2024/08/25) Changed the main instantiation action hook from 'init_objects' to 'init_objects_preloader'.
 
