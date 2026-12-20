@@ -95,9 +95,9 @@ if ( ! class_exists( 'WpssoFaqRegister' ) ) {
 					switch_to_blog( $blog_id );
 
 					call_user_func_array( $method, array( $args ) );
+				
+					restore_current_blog();
 				}
-
-				restore_current_blog();
 
 			} else {
 
@@ -138,7 +138,7 @@ if ( ! class_exists( 'WpssoFaqRegister' ) ) {
 
 		public static function register_question_post_type() {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			$is_public = empty( $wpsso->options[ 'faq_public_disabled' ] ) ? true : false;
 
@@ -227,7 +227,7 @@ if ( ! class_exists( 'WpssoFaqRegister' ) ) {
 
 		public static function register_faq_category_taxonomy() {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( ! empty( $wpsso->options[ 'faq_category_disabled' ] ) ) return;
 
@@ -275,7 +275,7 @@ if ( ! class_exists( 'WpssoFaqRegister' ) ) {
 
 		public static function register_faq_tag_taxonomy() {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( ! empty( $wpsso->options[ 'faq_tag_disabled' ] ) ) return;
 
