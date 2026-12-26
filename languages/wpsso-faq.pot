@@ -140,298 +140,298 @@ msgstr ""
 msgid "FAQ Shortcode"
 msgstr ""
 
-#: lib/register.php:146
+#: lib/register.php:139
 msgctxt "post type general name"
 msgid "Questions"
 msgstr ""
 
-#: lib/register.php:147
+#: lib/register.php:140
 msgctxt "post type singular name"
 msgid "Question"
 msgstr ""
 
-#: lib/register.php:148 lib/register.php:149
+#: lib/register.php:141 lib/register.php:142
 msgid "Add Question"
 msgstr ""
 
-#: lib/register.php:150
+#: lib/register.php:143
 msgid "Edit Question"
 msgstr ""
 
-#: lib/register.php:151
+#: lib/register.php:144
 msgid "New Question"
 msgstr ""
 
-#: lib/register.php:152
+#: lib/register.php:145
 msgid "View Question"
 msgstr ""
 
-#: lib/register.php:153
+#: lib/register.php:146
 msgid "View Questions"
 msgstr ""
 
-#: lib/register.php:154
+#: lib/register.php:147
 msgid "Search Questions"
 msgstr ""
 
-#: lib/register.php:155
+#: lib/register.php:148
 msgid "No questions found"
 msgstr ""
 
-#: lib/register.php:156
+#: lib/register.php:149
 msgid "No questions found in Trash"
 msgstr ""
 
-#: lib/register.php:157
+#: lib/register.php:150
 msgid "Parent Question:"
 msgstr ""
 
-#: lib/register.php:158
+#: lib/register.php:151
 msgid "All Questions"
 msgstr ""
 
-#: lib/register.php:159
+#: lib/register.php:152
 msgid "Question Archives"
 msgstr ""
 
-#: lib/register.php:160
+#: lib/register.php:153
 msgid "Question Attributes"
 msgstr ""
 
-#: lib/register.php:161
+#: lib/register.php:154
 msgid "Insert into answer"
 msgstr ""
 
-#: lib/register.php:162
+#: lib/register.php:155
 msgid "Uploaded to this question"
 msgstr ""
 
-#: lib/register.php:163
+#: lib/register.php:156
 msgid "Question Image"
 msgstr ""
 
-#: lib/register.php:164
+#: lib/register.php:157
 msgid "Set question image"
 msgstr ""
 
-#: lib/register.php:165
+#: lib/register.php:158
 msgid "Remove question image"
 msgstr ""
 
-#: lib/register.php:166
+#: lib/register.php:159
 msgid "Use as question image"
 msgstr ""
 
-#: lib/register.php:167
+#: lib/register.php:160
 msgctxt "admin menu name"
 msgid "SSO FAQs"
 msgstr ""
 
-#: lib/register.php:168
+#: lib/register.php:161
 msgid "Filter questions"
 msgstr ""
 
-#: lib/register.php:169
+#: lib/register.php:162
 msgid "Questions list navigation"
 msgstr ""
 
-#: lib/register.php:170
+#: lib/register.php:163
 msgid "Questions list"
 msgstr ""
 
-#: lib/register.php:171
+#: lib/register.php:164
 msgctxt "admin bar name"
 msgid "Question"
 msgstr ""
 
-#: lib/register.php:172
+#: lib/register.php:165
 msgid "Question published."
 msgstr ""
 
-#: lib/register.php:173
+#: lib/register.php:166
 msgid "Question published privately."
 msgstr ""
 
-#: lib/register.php:174
+#: lib/register.php:167
 msgid "Question reverted to draft."
 msgstr ""
 
-#: lib/register.php:175
+#: lib/register.php:168
 msgid "Question scheduled."
 msgstr ""
 
-#: lib/register.php:176
+#: lib/register.php:169
 msgid "Question updated."
 msgstr ""
 
-#: lib/register.php:204
+#: lib/register.php:197
 msgctxt "post type label"
 msgid "Question"
 msgstr ""
 
-#: lib/register.php:206
+#: lib/register.php:199
 msgctxt "post type description"
 msgid "Question and Answer"
 msgstr ""
 
-#: lib/register.php:237
+#: lib/register.php:230
 msgid "FAQ Pages"
 msgstr ""
 
-#: lib/register.php:238
+#: lib/register.php:231
 msgid "FAQ Page"
 msgstr ""
 
-#: lib/register.php:239
+#: lib/register.php:232
 msgctxt "admin menu name"
 msgid "FAQ Pages"
 msgstr ""
 
-#: lib/register.php:240
+#: lib/register.php:233
 msgid "All FAQ Pages"
 msgstr ""
 
-#: lib/register.php:241
+#: lib/register.php:234
 msgid "Edit FAQ Page"
 msgstr ""
 
-#: lib/register.php:242
+#: lib/register.php:235
 msgid "View FAQ Page"
 msgstr ""
 
-#: lib/register.php:243
+#: lib/register.php:236
 msgid "Update FAQ Page"
 msgstr ""
 
-#: lib/register.php:244
+#: lib/register.php:237
 msgid "Add New FAQ Page"
 msgstr ""
 
-#: lib/register.php:245
+#: lib/register.php:238
 msgid "New FAQ Page Name"
 msgstr ""
 
-#: lib/register.php:246
+#: lib/register.php:239
 msgid "Parent FAQ Page"
 msgstr ""
 
-#: lib/register.php:247
+#: lib/register.php:240
 msgid "Parent FAQ Page:"
 msgstr ""
 
-#: lib/register.php:248
+#: lib/register.php:241
 msgid "Search FAQ Pages"
 msgstr ""
 
-#: lib/register.php:249
+#: lib/register.php:242
 msgid "Popular FAQ Pages"
 msgstr ""
 
-#: lib/register.php:250
+#: lib/register.php:243
 msgid "Separate FAQ pages with commas"
 msgstr ""
 
-#: lib/register.php:251
+#: lib/register.php:244
 msgid "Add or remove FAQ pages"
 msgstr ""
 
-#: lib/register.php:252 lib/register.php:300
+#: lib/register.php:245 lib/register.php:293
 msgid "Choose from the most used"
 msgstr ""
 
-#: lib/register.php:253
+#: lib/register.php:246
 msgid "No FAQ pages found."
 msgstr ""
 
-#: lib/register.php:254
+#: lib/register.php:247
 msgid "← Back to FAQ pages"
 msgstr ""
 
-#: lib/register.php:258
+#: lib/register.php:251
 msgctxt "taxonomy label"
 msgid "FAQ Pages"
 msgstr ""
 
-#: lib/register.php:269
+#: lib/register.php:262
 msgctxt "taxonomy description"
 msgid "FAQ Pages for Questions and Answers"
 msgstr ""
 
-#: lib/register.php:285
+#: lib/register.php:278
 msgid "FAQ Tags"
 msgstr ""
 
-#: lib/register.php:286
+#: lib/register.php:279
 msgid "FAQ Tag"
 msgstr ""
 
-#: lib/register.php:287
+#: lib/register.php:280
 msgctxt "admin menu name"
 msgid "FAQ Tags"
 msgstr ""
 
-#: lib/register.php:288
+#: lib/register.php:281
 msgid "All FAQ Tags"
 msgstr ""
 
-#: lib/register.php:289
+#: lib/register.php:282
 msgid "Edit FAQ Tag"
 msgstr ""
 
-#: lib/register.php:290
+#: lib/register.php:283
 msgid "View FAQ Tag"
 msgstr ""
 
-#: lib/register.php:291
+#: lib/register.php:284
 msgid "Update FAQ Tag"
 msgstr ""
 
-#: lib/register.php:292
+#: lib/register.php:285
 msgid "Add New FAQ Tag"
 msgstr ""
 
-#: lib/register.php:293
+#: lib/register.php:286
 msgid "New FAQ Tag Name"
 msgstr ""
 
-#: lib/register.php:294
+#: lib/register.php:287
 msgid "Parent FAQ Tag"
 msgstr ""
 
-#: lib/register.php:295
+#: lib/register.php:288
 msgid "Parent FAQ Tag:"
 msgstr ""
 
-#: lib/register.php:296
+#: lib/register.php:289
 msgid "Search FAQ Tags"
 msgstr ""
 
-#: lib/register.php:297
+#: lib/register.php:290
 msgid "Popular FAQ Tags"
 msgstr ""
 
-#: lib/register.php:298
+#: lib/register.php:291
 msgid "Separate FAQ tags with commas"
 msgstr ""
 
-#: lib/register.php:299
+#: lib/register.php:292
 msgid "Add or remove FAQ tags"
 msgstr ""
 
-#: lib/register.php:301
+#: lib/register.php:294
 msgid "No FAQ tags found."
 msgstr ""
 
-#: lib/register.php:302
+#: lib/register.php:295
 msgid "← Back to FAQ tags"
 msgstr ""
 
-#: lib/register.php:306
+#: lib/register.php:299
 msgctxt "taxonomy label"
 msgid "FAQ Tags"
 msgstr ""
 
-#: lib/register.php:317
+#: lib/register.php:310
 msgctxt "taxonomy description"
 msgid "FAQ Tags for Questions and Answers"
 msgstr ""
